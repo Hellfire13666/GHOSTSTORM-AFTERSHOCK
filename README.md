@@ -1,111 +1,171 @@
+<!-- GLITCHBYTE LABS // GHOSTSTORM FAMILY -->
 <div align="center">
 
-# 👻 GHOSTSTORM // AFTERSHOCK
+# 👻 GHOSTSTORM
+## 🌈 AFTERSHOCK // WINDOWS VERSION
 
-### 🌈 WINDOWS VERSION · GLITCHBYTE LABS
+### THE WORLD NEVER STOPS TRANSMITTING.
 
-**THE WORLD NEVER STOPS TRANSMITTING.**
+**GLITCHBYTE LABS · ORIGINAL WINDOWS SISTER EDITION**
 
 ```text
-╔══════════════════════════════════════════════════════════════════╗
-║        G H O S T S T O R M   //   A F T E R S H O C K           ║
-║                     WINDOWS SISTER EDITION                     ║
-║                                                                  ║
-║   🌐 WORLD ATLAS  ·  🌋 EARTHQUAKES  ·  🪐 SPACE  ·  📰 NEWS     ║
-║   📚 BOOKS        ·  🏛️ HISTORY      ·  🎨 ART    ·  🔬 SCIENCE  ║
-║                                                                  ║
-║               NINE ENGINES  //  ONE SPECTRAL WORLD              ║
-╚══════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════╗
+║       G H O S T S T O R M  //  A F T E R S H O C K        ║
+║                                                              ║
+║   🌋 SEISMIC   🌐 ATLAS     🏛️ HISTORY   🌊 EARTH          ║
+║   🪐 COSMOS    📚 BOOKS     🔬 SCIENCE   🎨 CULTURE        ║
+║                       📰 WORLD CURRENT                     ║
+║                                                              ║
+║         NINE DISCOVERY ENGINES · ONE SPECTRAL WORLD          ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
-**🟢 WINDOWS + UBUNTU WSL2** · **🟣 SPECTRAL WORLD MAP** · **🔵 LOCAL PYTHON VIEWER** · **🌈 RAINBOW SOURCE LINKS**
+**🟢 WINDOWS 11 + UBUNTU WSL2** &nbsp;|&nbsp; **💜 SPECTRAL WORLD ATLAS** &nbsp;|&nbsp; **🌈 RAINBOW SOURCE URLS**
 
-[**ORIGINAL GHOSTSTORM LAB**](https://github.com/Hellfire13666/GHOSTSTORM-LAB) · [**DEAD AIR MODULES**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES) · [**GLITCHBYTE LABS**](https://github.com/Hellfire13666)
+[**💜 ORIGINAL LINUX GHOSTSTORM**](https://github.com/Hellfire13666/GHOSTSTORM-LAB) · [**👻 DEAD AIR PROTOCOL MODULES**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES) · [**⚡ GLITCHBYTE LABS**](https://github.com/Hellfire13666)
 
 </div>
 
 ---
 
-## ⚡ AFTERSHOCK // THE WINDOWS SISTER BUILD
+## ⚡ MEET THE SISTERS
 
-**GHOSTSTORM // AFTERSHOCK** is a standalone Windows edition of the GHOSTSTORM family, designed to explore live public information on a spectral world map with nine independent discovery panels.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-The completed **local Windows build** includes a startup splash screen, custom desktop icon, Windows installer, Python application, interactive map, independent searches, paginated results, source URLs and copy controls.
+### 💜 GHOSTSTORM // DEAD AIR PROTOCOL
+**ORIGINAL LINUX EDITION**
 
-> **Publication status:** The Windows application is built and locally committed as **`0b19fa3`**, containing **15 files**. Its first GitHub upload was blocked by Git authentication. **This repository currently hosts its landing page only.** Do not mistake the repository download for the complete Windows application until the verified local source, installer and original artwork are uploaded.
+The original terminal-driven GHOSTSTORM research family, with its colorful **HEXCODEX** guest laboratory, public-source research recipes and documented module switchboard.
 
-## 🌍 THE NINE DISCOVERY ENGINES
+**Signature:** `THE AIR IS DEAD. THE GHOSTS ARE LIVE.`
 
-| Signal | Engine | World to explore |
-|:--:|---|---|
-| 🌋 | **SEISMIC ECHO** | USGS earthquake activity and map points |
-| 🌐 | **ATLAS PULSE** | Places, geographic context and world discovery |
-| 🏛️ | **CHRONICLE** | History, civilizations and historical topics |
-| 🌊 | **TERRAFLOW** | Rivers, mountains, deserts and natural geography |
-| 🪐 | **COSMIC WAVE** | NASA discoveries, planets, stars and space |
-| 📚 | **PAPERTRAIL** | Literature, books and authors |
-| 🔬 | **QUANTUM BLOOM** | Scientific studies and research topics |
-| 🎨 | **CULTURE SHIFT** | Art history, artists and cultural movements |
-| 📰 | **WORLD CURRENT** | Global and regional news discoveries |
+**Experience:** Linux terminal · one-word `ghoststorm` launch · geography and historical public-source discovery · guest recipes · source receipts.
 
-### 🔎 TEST THE SIGNAL
+[**ENTER ORIGINAL GHOSTSTORM LAB**](https://github.com/Hellfire13666/GHOSTSTORM-LAB)
 
-| Module | Search example |
+[**EXPLORE DEAD AIR MODULES**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES)
+
+</td>
+<td width="50%" valign="top">
+
+### 💚 GHOSTSTORM // AFTERSHOCK
+**NEW WINDOWS SISTER EDITION**
+
+A separate Windows + WSL world-discovery application with **nine large research panels**, an interactive black spectral Earth map, neon radar styling, paginated live findings and rainbow-colored source URLs.
+
+**Signature:** `THE WORLD NEVER STOPS TRANSMITTING.`
+
+**Experience:** Windows desktop shortcut · custom startup artwork · local Python dashboard · map pins · source-copy controls.
+
+[**VIEW WINDOWS EDITION REPOSITORY**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK)
+
+</td>
+</tr>
+</table>
+
+**ONE FAMILY. TWO INDEPENDENT BUILDS.** These editions share their GHOSTSTORM identity and repository navigation. They do **not** share an active server, synchronize results, or replace one another's engines.
+
+---
+
+## 🌍 AFTERSHOCK // NINE SIGNAL CHAMBERS
+
+| | Discovery engine | Explorer focus | Try a search |
+|:---:|---|---|---|
+| 🌋 | **SEISMIC ECHO** | USGS earthquakes, world activity and map pins | `World` · `Japan` · `Alaska` |
+| 🌐 | **ATLAS PULSE** | Countries, cities and geographic context | `Cape Girardeau` · `Tokyo` |
+| 🏛️ | **CHRONICLE** | History, civilizations and archival topics | `Ancient Egypt` · `Silk Road` |
+| 🌊 | **TERRAFLOW** | Rivers, mountains, deserts and landscapes | `Mississippi River` · `Sahara Desert` |
+| 🪐 | **COSMIC WAVE** | Astronomy, planets and space discoveries | `Mars` · `Orion Nebula` |
+| 📚 | **PAPERTRAIL** | Literature, authors and published works | `Jane Austen` · `Mary Shelley` |
+| 🔬 | **QUANTUM BLOOM** | Scientific publications and research | `Solar energy` · `Ocean currents` |
+| 🎨 | **CULTURE SHIFT** | Artworks, artists and cultural movements | `Monet` · `Japanese woodblock prints` |
+| 📰 | **WORLD CURRENT** | News discovery across regions and subjects | `Missouri weather` · `Space exploration` |
+
+### 🌈 THE WINDOWS EXPERIENCE
+
+- **Spectral world atlas:** black starfield backdrop, neon geographic boundaries, radar effects and research map pins.
+- **Nine separate search stations:** independent input, example searches and results displayed inside each module.
+- **Research results:** pagination, visible provider links and copyable full URLs.
+- **Windows identity:** original fractured-Earth splash artwork, spectral ghost icon and a GLITCHBYTE LABS desktop shortcut.
+- **Local operation:** Python application running on the user's own Windows/Ubuntu WSL setup.
+
+### 🎨 APPROVED ORIGINAL ARTWORK
+
+**Visual concept:** fractured neon Earth · glowing spectral ghost · cyan, lime and magenta interface accents · vivid rainbow signal waves · clearly labeled **WINDOWS VERSION**.
+
+The original `AFTERSHOCK-Windows-Art/Startup.png` and `AFTERSHOCK.ico` are preserved in the completed **local** build. Their image previews will be added here **after the actual originals are uploaded**, rather than replacing them with unrelated art.
+
+---
+
+## 🖥️ WINDOWS LAUNCH // ACTUAL BUILD
+
+**Local verification:** Windows 11 + Ubuntu WSL2, Python 3.12.3, application launcher, splash screen and installer. The app was locally committed with **15 files** as `0b19fa3`.
+
+> **⚠️ SOURCE RELEASE PENDING:** This GitHub repository currently contains its **showcase README only**. The full 15-file application, custom icon, original startup artwork and installer have **not yet been uploaded to GitHub**. Do not treat **Code → Download ZIP** as a working installation package yet.
+
+Once the original build is uploaded:
+
+1. Download the complete repository into a **permanent Windows folder** and extract it.
+2. Keep both `AFTERSHOCK-Color/` and `AFTERSHOCK-Windows-Art/` beside `INSTALL-WINDOWS.cmd`.
+3. Make sure **Ubuntu WSL2** and **Python 3** are available.
+4. Run `INSTALL-WINDOWS.cmd` to verify required files and create or preserve the GLITCHBYTE LABS desktop shortcut.
+5. Launch **GHOSTSTORM AFTERSHOCK - Windows Version**. Open **http://127.0.0.1:8793** in your browser.
+6. Stop the Python server with **Ctrl+C** in its terminal.
+
+The installer does not automatically install Ubuntu, Python or dependencies, and does not relocate the project. No automatic public deployment is provided.
+
+### 📡 PUBLIC SOURCE NETWORK
+
+**USGS** · **Wikipedia** · **Open-Meteo** · **NASA** · **Crossref** · **Europe PMC** · **Art Institute of Chicago** · **Google News** · **Bing News**
+
+The discovery stations use different source combinations. Public providers may be unavailable, rate-limit requests or return different numbers of results.
+
+---
+
+## 👻 THE GHOSTSTORM CONNECTION
+
+<div align="center">
+
+```text
+                  👻  G H O S T S T O R M
+                            │
+            ┌───────────────┴────────────────┐
+            │                                │
+       💜 DEAD AIR                       💚 AFTERSHOCK
+       LINUX EDITION                    WINDOWS EDITION
+            │                                │
+    HEXCODEX · GHOST MAP             NINE SIGNAL CHAMBERS
+     GUEST RECIPE DECK               SPECTRAL WORLD ATLAS
+            │                                │
+            └───────────────┬────────────────┘
+                            │
+                     GLITCHBYTE LABS
+                 ORIGINAL BUILDS PRESERVED
+```
+
+</div>
+
+| GHOSTSTORM destination | What is actually there |
 |---|---|
-| SEISMIC ECHO | `Japan` · `Alaska` · `World` |
-| ATLAS PULSE | `Cape Girardeau` · `Tokyo` |
-| CHRONICLE | `Ancient Egypt` · `Silk Road` |
-| TERRAFLOW | `Mississippi River` · `Sahara Desert` |
-| COSMIC WAVE | `Mars` · `Orion Nebula` |
-| PAPERTRAIL | `Jane Austen` · `Mary Shelley` |
-| QUANTUM BLOOM | `Solar energy` · `Ocean currents` |
-| CULTURE SHIFT | `Monet` · `Japanese woodblock prints` |
-| WORLD CURRENT | `Missouri weather` · `Space exploration` |
+| [🌈 **GHOSTSTORM-LAB**](https://github.com/Hellfire13666/GHOSTSTORM-LAB) | Original HEXCODEX guest page, beginner installer information and 20 public research recipes |
+| [👻 **GHOSTSTORM-DEAD-AIR-MODULES**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES) | Original six-group module directory and documentation |
+| [💚 **GHOSTSTORM-AFTERSHOCK**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK) | Windows sister-edition showcase; full local source upload pending |
 
-## 🎨 VISUAL IDENTITY // ORIGINAL ART
-
-The approved Windows design uses **a fractured neon Earth, spectral rainbow waves, a luminous ghost and cyan-lime-magenta interface accents**. The local release includes the original `Startup.png` and `AFTERSHOCK.ico`, with a matching Windows launcher.
-
-**Artwork preview will appear here once the original image files have been uploaded.** No replacement or generated placeholder is being substituted.
-
-## 🖥️ INSTALL // WINDOWS EDITION
-
-The local project was tested with **Windows 11, Ubuntu WSL2 and Python 3.12.3**.
-
-Once the actual build files appear in this repository:
-
-1. Download the repository ZIP and extract it into a **permanent folder**.
-2. Verify that both `AFTERSHOCK-Color` and `AFTERSHOCK-Windows-Art` folders are present.
-3. Run **`INSTALL-WINDOWS.cmd`**. It checks prerequisites and preserves an existing desktop shortcut.
-4. Use the **GHOSTSTORM AFTERSHOCK - Windows Version** shortcut in the **GLITCHBYTE LABS** desktop folder.
-5. Open the local viewer at **http://127.0.0.1:8793**. Stop the server with **Ctrl+C** in its terminal.
-
-The current installer does **not** install Ubuntu or Python for you and does **not** move the extracted build. Keep the files together in their permanent folder. Live searches require internet access and can be affected by source availability or rate limits.
-
-## 📡 SOURCE NETWORK
-
-Public information is drawn from services and collections including **USGS**, **Wikipedia**, **Open-Meteo**, **NASA**, **Crossref**, **Europe PMC**, **Art Institute of Chicago**, **Google News** and **Bing News**. Individual modules use their own source combinations. Availability and result counts vary.
-
-## 👻 ONE GHOSTSTORM FAMILY · TWO EDITIONS
-
-| Edition | Purpose | Repository |
-|---|---|---|
-| **GHOSTSTORM // DEAD AIR PROTOCOL** | Original Linux research ecosystem | [DEAD AIR MODULES](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES) |
-| **GHOSTSTORM // HEXCODEX** | Original guest page and guided research recipes | [GHOSTSTORM LAB](https://github.com/Hellfire13666/GHOSTSTORM-LAB) |
-| **GHOSTSTORM // AFTERSHOCK** | Standalone Windows sister edition with nine world-discovery engines | **This repository** |
-
-**Connected by project identity and documentation, not by shared runtime or automatic data exchange.** The original Linux modules, existing guest page and source files remain independent.
+**Preservation rule:** Original Linux tools, artwork, launcher, module documentation and existing repositories are left unchanged. AFTERSHOCK is an additional sister tool, not a replacement or merged engine.
 
 ---
 
 <div align="center">
 
 ### 💚 THE AIR IS DEAD. THE GHOSTS ARE LIVE.
+### 🌈 THE WORLD NEVER STOPS TRANSMITTING.
 
-**GHOSTSTORM // AFTERSHOCK · WINDOWS VERSION**
+**GHOSTSTORM // DEAD AIR PROTOCOL** &nbsp; ✦ &nbsp; **GHOSTSTORM // AFTERSHOCK**
 
-*Original concept, development and artwork · GLITCHBYTE LABS · RosieGlitchbyte*
+*Concept · development · original artwork by GLITCHBYTE LABS / RosieGlitchbyte*
 
-**ONE FAMILY. TWO EDITIONS. A WHOLE WORLD OF SIGNALS.** 🌈
+**TWO EDITIONS · ONE GHOSTSTORM UNIVERSE**
 
 </div>
