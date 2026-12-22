@@ -1,6 +1,8 @@
 <!-- GLITCHBYTE LABS // GHOSTSTORM FAMILY -->
 <div align="center">
 
+![GHOSTSTORM family banner](GHOSTSTORM-SOCIAL-SHARE.jpg)
+
 # 👻 GHOSTSTORM
 ## 🌈 AFTERSHOCK // WINDOWS VERSION
 
@@ -95,7 +97,9 @@ A separate Windows + WSL world-discovery application with **nine large research 
 
 **Visual concept:** fractured neon Earth · glowing spectral ghost · cyan, lime and magenta interface accents · vivid rainbow signal waves · clearly labeled **WINDOWS VERSION**.
 
-The original `AFTERSHOCK-Windows-Art/Startup.png` and `AFTERSHOCK.ico` are preserved in the completed **local** build. Their image previews will be added here **after the actual originals are uploaded**, rather than replacing them with unrelated art.
+The original `AFTERSHOCK-Windows-Art/Startup.png` and `AFTERSHOCK.ico` are preserved in the completed **local** build. The approved Windows artwork is showcased below.
+
+![AFTERSHOCK Windows artwork](Ghoststorm%20aftershock%20over%20fractured%20Earth.png)
 
 ---
 
@@ -103,7 +107,7 @@ The original `AFTERSHOCK-Windows-Art/Startup.png` and `AFTERSHOCK.ico` are prese
 
 **Local verification:** Windows 11 + Ubuntu WSL2, Python 3.12.3, application launcher, splash screen and installer. The app was locally committed with **15 files** as `0b19fa3`.
 
-> **⚠️ SOURCE RELEASE PENDING:** This GitHub repository currently contains its **showcase README only**. The full 15-file application, custom icon, original startup artwork and installer have **not yet been uploaded to GitHub**. Do not treat **Code → Download ZIP** as a working installation package yet.
+> **⚠️ SOURCE RELEASE PENDING:** This GitHub repository currently contains its **showcase README and original promotional artwork**. The full 15-file application, custom icon and installer have **not yet been uploaded to GitHub as a complete application package**. Do not treat **Code → Download ZIP** as a working installation package yet.
 
 Once the original build is uploaded:
 
@@ -151,7 +155,7 @@ The discovery stations use different source combinations. Public providers may b
 |---|---|
 | [🌈 **GHOSTSTORM-LAB**](https://github.com/Hellfire13666/GHOSTSTORM-LAB) | Original HEXCODEX guest page, beginner installer information and 20 public research recipes |
 | [👻 **GHOSTSTORM-DEAD-AIR-MODULES**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES) | Original six-group module directory and documentation |
-| [💚 **GHOSTSTORM-AFTERSHOCK**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK) | Windows sister-edition showcase; full local source upload pending |
+| [💚 **GHOSTSTORM-AFTERSHOCK**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK) | Windows sister-edition showcase and artwork; full local source upload pending |
 
 **Preservation rule:** Original Linux tools, artwork, launcher, module documentation and existing repositories are left unchanged. AFTERSHOCK is an additional sister tool, not a replacement or merged engine.
 
