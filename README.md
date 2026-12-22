@@ -1,26 +1,11 @@
 <!-- GLITCHBYTE LABS // GHOSTSTORM FAMILY -->
 <div align="center">
 
-![GHOSTSTORM family banner](GHOSTSTORM-SOCIAL-SHARE.jpg)
+<img src="GHOSTSTORM-SOCIAL-SHARE.jpg" alt="GLITCHBYTE LABS — GHOSTSTORM family: Dead Air Protocol Linux and Aftershock Windows" width="100%">
 
-# 👻 GHOSTSTORM
-## 🌈 AFTERSHOCK // WINDOWS VERSION
+### 💜 ORIGINAL LINUX · 💚 WINDOWS SISTER EDITION
 
-### THE WORLD NEVER STOPS TRANSMITTING.
-
-**GLITCHBYTE LABS · ORIGINAL WINDOWS SISTER EDITION**
-
-```text
-╔══════════════════════════════════════════════════════════════╗
-║       G H O S T S T O R M  //  A F T E R S H O C K        ║
-║                                                              ║
-║   🌋 SEISMIC   🌐 ATLAS     🏛️ HISTORY   🌊 EARTH          ║
-║   🪐 COSMOS    📚 BOOKS     🔬 SCIENCE   🎨 CULTURE        ║
-║                       📰 WORLD CURRENT                     ║
-║                                                              ║
-║         NINE DISCOVERY ENGINES · ONE SPECTRAL WORLD          ║
-╚══════════════════════════════════════════════════════════════╝
-```
+**TWO EDITIONS · ONE GHOSTSTORM UNIVERSE**
 
 **🟢 WINDOWS 11 + UBUNTU WSL2** &nbsp;|&nbsp; **💜 SPECTRAL WORLD ATLAS** &nbsp;|&nbsp; **🌈 RAINBOW SOURCE URLS**
 
@@ -93,23 +78,19 @@ A separate Windows + WSL world-discovery application with **nine large research 
 - **Windows identity:** original fractured-Earth splash artwork, spectral ghost icon and a GLITCHBYTE LABS desktop shortcut.
 - **Local operation:** Python application running on the user's own Windows/Ubuntu WSL setup.
 
-### 🎨 APPROVED ORIGINAL ARTWORK
+### 🎨 ORIGINAL WINDOWS ARTWORK
 
-**Visual concept:** fractured neon Earth · glowing spectral ghost · cyan, lime and magenta interface accents · vivid rainbow signal waves · clearly labeled **WINDOWS VERSION**.
-
-The original `AFTERSHOCK-Windows-Art/Startup.png` and `AFTERSHOCK.ico` are preserved in the completed **local** build. The approved Windows artwork is showcased below.
-
-![AFTERSHOCK Windows artwork](Ghoststorm%20aftershock%20over%20fractured%20Earth.png)
+<img src="Ghoststorm%20aftershock%20over%20fractured%20Earth.png" alt="GHOSTSTORM AFTERSHOCK Windows Version with original neon fractured Earth artwork" width="100%">
 
 ---
 
-## 🖥️ WINDOWS LAUNCH // ACTUAL BUILD
+## 🖥️ WINDOWS LAUNCH
 
-**Local verification:** Windows 11 + Ubuntu WSL2, Python 3.12.3, application launcher, splash screen and installer. The app was locally committed with **15 files** as `0b19fa3`.
+**Platform:** Windows 11 · Ubuntu WSL2 · Python 3.12.3 (tested locally).
 
-> **⚠️ SOURCE RELEASE PENDING:** This GitHub repository currently contains its **showcase README and original promotional artwork**. The full 15-file application, custom icon and installer have **not yet been uploaded to GitHub as a complete application package**. Do not treat **Code → Download ZIP** as a working installation package yet.
+**Installation files:** The tested Windows source and installer are still local; the GitHub repository currently contains the showcase and artwork, not the installable application. Download the complete build only after its source files have been published.
 
-Once the original build is uploaded:
+**Install once the source release is available:**
 
 1. Download the complete repository into a **permanent Windows folder** and extract it.
 2. Keep both `AFTERSHOCK-Color/` and `AFTERSHOCK-Windows-Art/` beside `INSTALL-WINDOWS.cmd`.
@@ -155,7 +136,7 @@ The discovery stations use different source combinations. Public providers may b
 |---|---|
 | [🌈 **GHOSTSTORM-LAB**](https://github.com/Hellfire13666/GHOSTSTORM-LAB) | Original HEXCODEX guest page, beginner installer information and 20 public research recipes |
 | [👻 **GHOSTSTORM-DEAD-AIR-MODULES**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES) | Original six-group module directory and documentation |
-| [💚 **GHOSTSTORM-AFTERSHOCK**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK) | Windows sister-edition showcase and artwork; full local source upload pending |
+| [💚 **GHOSTSTORM-AFTERSHOCK**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK) | Windows sister-edition showcase and original artwork |
 
 **Preservation rule:** Original Linux tools, artwork, launcher, module documentation and existing repositories are left unchanged. AFTERSHOCK is an additional sister tool, not a replacement or merged engine.
 
